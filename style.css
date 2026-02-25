@@ -147,7 +147,7 @@ button:active{
 
 .illusion-container img{
     width: 70%; 
-    animation: rotate 3s linear infinite;
+    animation: rotate 2s linear infinite;
 }
 
 @keyframes rotate {
