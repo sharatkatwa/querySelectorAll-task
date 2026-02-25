@@ -1,0 +1,155 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html,body{
+    width: 100%;
+    height: 100%;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+}
+
+header{
+    position: fixed;
+    height: 80px;
+    width: 100%;
+    font-size: 1.5rem;
+    background-color: rgba(0, 0, 0, 0.349);
+    color: white;
+    display: flex;
+    align-items: center;
+    backdrop-filter: blur(20px);
+    transition: all ease-in 0.2s;
+    z-index: 99;
+
+}
+
+nav{
+    width: 100%;
+    padding: 0 5%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+}
+
+nav .left{
+    font-size: 1.3rem;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 20px;
+}
+
+main{
+    min-height: 100vh;
+    width: 100%;
+}
+
+img{
+    width: 100%;
+}
+
+section{
+    min-height: 100vh;
+    width: 100%;
+    background-color: #1f271d;
+    color: white;
+    padding: 5% 0;
+}
+
+section.hero{
+    background-image: url(./assets//pexels-luisdelrio-15286.jpg);
+    font-size: 5rem;
+    position: relative;
+    
+}
+
+.hero h1{
+    font-family:Verdana, Geneva, Tahoma, sans-serif;
+    position: absolute;
+    transform: translate(-50%,-50%);
+    top: 50%;
+    left: 50%;
+    line-height: .9;
+    letter-spacing: -15px;
+    border-left: 3px solid white;
+    
+}
+
+.list-container{
+    width: 80%;
+    min-height: fit-content;
+    margin: 0 auto;
+    background-color: #161b14;
+    border:1px solid #384130f5;
+    border-radius: 30px;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    padding: 20px 50px;
+}
+
+.friend-container{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    font-size: 1.4rem;
+    background-color: #20271d;
+    padding: 10px 20px;
+    border-radius: 20px;
+    border: 1px solid #334130f5;
+}
+
+button{
+    background-color: royalblue;
+    padding: 1em 2em;
+    border: none;
+    border-radius: 10px;
+    font-size: 1.135rem;
+    font-weight: 600;
+    color: white;
+}
+
+button:active{
+    scale: .97;
+}
+.friend-container p{
+    font-weight: 400;
+}
+.friend-container h5{
+    font-size: 1.5rem;
+    width: 40%;
+}
+
+.illusion{
+    display: grid;
+    /* grid-template-columns: 1fr 1fr; */
+    gap: 20px;
+    grid-template-columns: repeat(auto-fit, minmax(400px, 1fr));
+
+}
+
+.illusion-container{
+    background-color: #99bd92;
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    
+}
+
+.illusion-container img{
+    width: 70%; 
+    animation: rotate 5s linear infinite;
+}
+
+@keyframes rotate {
+    from {
+        transform: rotate(0deg);
+    }
+    to {
+        transform: rotate(360deg);
+    }
+}
